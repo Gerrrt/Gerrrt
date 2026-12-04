@@ -12,7 +12,10 @@ army cyber warrant officer · red teamer · writes crappy tools · breaks things
 I'm a U.S. Army cyber warrant officer (**CW2 / 170A**) and I've spent about **14 years** 
 trying to figure out computers. These days that's mostly red teaming, 
 pentesting, and writing throwaway Python/Bash that makes the tedious 80% go faster.
-Lately I've been trying to figure out **threat hunting**.
+Lately I've been trying to figure out **threat hunting**. Right now I'm a
+**Training with Industry Fellow at Microsoft** (Azure).
+
+🌐 **Portfolio, write-ups & blog → [g3rt.com](https://g3rt.com)**
 
 ---
 
@@ -49,18 +52,24 @@ Languages I live in: `Python` · `Bash` · `PowerShell` · a little `C` · `Linu
 
 ### 🎖️ Certs
 
-**OSCP** — May 2019
-<!-- swap in your real baseline certs / credential links here -->
+**OSEP** — 2025 · **OSCP** — 2019
+
+<sub>Earlier: GIAC (GPEN · GCIH · GCFE), EC-Council (CEH · ECSA · CHFI), and Security+. Full list at <a href="https://g3rt.com/#certifications">g3rt.com</a>.</sub>
 
 ---
 
 ## 🗺️ Current Projects
 
+<sub>Longer write-ups for each live at <a href="https://g3rt.com/#work">g3rt.com</a>.</sub>
+
 | | Repo | What it is |
 |:--|:--|:--|
 | 👾 | **[dotgibson](https://github.com/dotgibson)** | My whole dotfiles ecosystem — one authored-once core (`zsh` · `nvim` · `tmux`) vendored across macOS, Windows/WSL2 & five Linux distros, with 🔴 offensive and 🔵 defensive role layers bolted on |
+| 🟣 | **[opseclint](https://github.com/ezekiellabs/opseclint)** | "What would a defender see?" — feed it a command or playbook, get the telemetry it generates and the detections that fire, scored 0–100. Rust, on crates.io |
+| 🧱 | **[HomeLab](https://github.com/Gerrrt/HomeLab)** | Proxmox + pfSense lab as code: seven default-deny VLANs and a Prometheus/Loki/Grafana stack for testing detections against real telemetry |
+| 🔐 | **[StonkSmith](https://github.com/Gerrrt/StonkSmith)** | Brokerage-consolidation CLI where the real work is the credential lifecycle: secrets live in the OS keyring, never the database |
 | 🧠 | **[htpx](https://github.com/dotgibson/htpx)** | ATT&CK-tagged, **red↔blue-paired** methodology corpus — every technique beside its detection |
-| 🧪 | **[ezekiellabs](https://github.com/ezekiellabs)** | Red/blue/purple team tooling — one tool so far: `opseclint` |
+| 🧪 | **[ezekiellabs](https://github.com/ezekiellabs)** | Red/blue/purple team tooling org — home of `opseclint` |
 
 <sub>Inside <b>dotgibson</b>: <a href="https://github.com/dotgibson/dotfiles-core">core</a> · <a href="https://github.com/dotgibson/dotfiles-Kali">Kali 🔴</a> · <a href="https://github.com/dotgibson/dotfiles-Defense">Defense 🔵</a> · <a href="https://github.com/dotgibson/dotfiles-web">web</a> · plus per-OS repos for macOS · Windows · Arch · Fedora · openSUSE · Gentoo · Alpine.</sub>
 
@@ -80,6 +89,7 @@ Languages I live in: `Python` · `Bash` · `PowerShell` · a little `C` · `Linu
 
 ### 📡 Reach Me
 
+[![Portfolio](https://img.shields.io/badge/portfolio-g3rt.com-9ece6a?style=for-the-badge&logo=astro&logoColor=white)](https://g3rt.com)
 [![Email](https://img.shields.io/badge/email-garrettallen2-7aa2f7?style=for-the-badge&logo=gmail&logoColor=white)](mailto:garrettallen2@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/garrettallen2/)
 
