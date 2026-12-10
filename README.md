@@ -27,6 +27,7 @@ Lately I've been trying to figure out **threat hunting**. Right now I'm a
 | 🧩 **Penetration Testing**                   | Network, AD, and application testing.                                          |
 | ⚙️ **Ethical Hacking & Weaponization**       | Python and Bash enumeration tooling, exploitation, and reporting.              |
 | 🔵 **Threat Hunting** _(actively expanding)_ | Turning offensive knowledge inward and building detections.                    |
+| 🧭 **Leadership & Mentorship**               | Mentored the operators who run offensive cyberspace operations; built and maintained the tools and procedures they rely on. |
 
 ---
 
@@ -64,12 +65,12 @@ Languages I live in: `Python` · `Bash` · `PowerShell` · a little `C` · `Linu
 
 | | Repo | What it is |
 |:--|:--|:--|
-| 👾 | **[dotgibson](https://github.com/dotgibson)** | My whole dotfiles ecosystem — one authored-once core (`zsh` · `nvim` · `tmux`) vendored across macOS, Windows/WSL2 & seven Linux distros, with 🔴 offensive and 🔵 defensive role layers bolted on |
 | 🟣 | **[opseclint](https://github.com/ezekiellabs/opseclint)** | "What would a defender see?" — feed it a command or playbook, get the telemetry it generates and the detections that fire, scored 0–100. Rust, on crates.io |
-| 🧱 | **[HomeLab](https://github.com/Gerrrt/HomeLab)** | Proxmox + pfSense lab as code: six default-deny VLANs plus a management LAN and a Prometheus/Loki/Grafana stack for testing detections against real telemetry |
 | 🛰️ | **[redteam-c2-infra](https://github.com/Gerrrt/redteam-c2-infra)** | Red-team C2 lab as code: a Sliver team server that never leaves the lab, fronted by disposable Terraform-built HTTPS redirectors, so a burned box is a `terraform apply`, not an incident |
-| 🔐 | **[StonkSmith](https://github.com/Gerrrt/StonkSmith)** | Brokerage-consolidation CLI where the real work is the credential lifecycle: secrets live in the OS keyring, never the database |
+| 🧱 | **[HomeLab](https://github.com/Gerrrt/HomeLab)** | Proxmox + pfSense lab as code: six default-deny VLANs plus a management LAN and a Prometheus/Loki/Grafana stack for testing detections against real telemetry |
 | 🧠 | **[htpx](https://github.com/dotgibson/htpx)** | ATT&CK-tagged, **red↔blue-paired** methodology corpus — every technique beside its detection |
+| 👾 | **[dotgibson](https://github.com/dotgibson)** | My whole dotfiles ecosystem — one authored-once core (`zsh` · `nvim` · `tmux`) vendored across macOS, Windows/WSL2 & seven Linux distros, with 🔴 offensive and 🔵 defensive role layers bolted on |
+| 🔐 | **[StonkSmith](https://github.com/Gerrrt/StonkSmith)** | Brokerage-consolidation CLI where the real work is the credential lifecycle: secrets live in the OS keyring, never the database |
 | 🧪 | **[ezekiellabs](https://github.com/ezekiellabs)** | Red/blue/purple team tooling org — home of `opseclint` |
 
 <sub>Inside <b>dotgibson</b>: <a href="https://github.com/dotgibson/dotfiles-core">core</a> · <a href="https://github.com/dotgibson/dotfiles-Offense">Offense 🔴</a> · <a href="https://github.com/dotgibson/dotfiles-Defense">Defense 🔵</a> · <a href="https://github.com/dotgibson/dotfiles-web">web</a> · plus per-OS repos for macOS · Windows · Debian/Ubuntu/Kali · Arch · Fedora · openSUSE · Gentoo · Alpine · NixOS.</sub>
