@@ -94,5 +94,6 @@ Languages I live in: `Python` · `Bash` · `PowerShell` · a little `C` · `Linu
 [![Portfolio](https://img.shields.io/badge/portfolio-g3rt.com-9ece6a?style=for-the-badge&logo=astro&logoColor=white)](https://g3rt.com)
 [![Email](https://img.shields.io/badge/email-garrettallen2-7aa2f7?style=for-the-badge&logo=gmail&logoColor=white)](mailto:garrettallen2@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/garrettallen2/)
+[![DEV](https://img.shields.io/badge/DEV-gerrrt-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/gerrrt)
 
 </div>
