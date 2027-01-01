@@ -69,11 +69,11 @@ Languages I live in: `Python` · `Bash` · `PowerShell` · a little `C` · `Linu
 | 🛰️ | **[redteam-c2-infra](https://github.com/Gerrrt/redteam-c2-infra)** | Red-team C2 lab as code: a Sliver team server that never leaves the lab, fronted by disposable Terraform-built HTTPS redirectors, so a burned box is a `terraform apply`, not an incident |
 | 🧱 | **[HomeLab](https://github.com/Gerrrt/HomeLab)** | Proxmox + pfSense lab as code: six default-deny VLANs plus a management LAN and a Prometheus/Loki/Grafana stack for testing detections against real telemetry |
 | 🧠 | **[htpx](https://github.com/dotgibson/htpx)** | ATT&CK-tagged, **red↔blue-paired** methodology corpus — every technique beside its detection |
-| 👾 | **[dotgibson](https://github.com/dotgibson)** | My whole dotfiles ecosystem — one authored-once core (`zsh` · `nvim` · `tmux`) vendored across macOS, Windows/WSL2 & seven Linux distros, with 🔴 offensive and 🔵 defensive role layers bolted on |
+| 👾 | **[dotgibson](https://github.com/dotgibson)** | My whole dotfiles ecosystem — one authored-once core (`zsh` · `nvim` · `tmux`) vendored across macOS, Windows/WSL2, FreeBSD & eight Linux repos, with 🔴 offensive and 🔵 defensive role layers bolted on |
 | 🔐 | **[StonkSmith](https://github.com/Gerrrt/StonkSmith)** | Brokerage-consolidation CLI where the real work is the credential lifecycle: secrets live in the OS keyring, never the database |
 | 🧪 | **[ezekiellabs](https://github.com/ezekiellabs)** | Red/blue/purple team tooling org — home of `opseclint` |
 
-<sub>Inside <b>dotgibson</b>: <a href="https://github.com/dotgibson/dotfiles-core">core</a> · <a href="https://github.com/dotgibson/dotfiles-Offense">Offense 🔴</a> · <a href="https://github.com/dotgibson/dotfiles-Defense">Defense 🔵</a> · <a href="https://github.com/dotgibson/dotfiles-web">web</a> · plus per-OS repos for macOS · Windows · Debian/Ubuntu/Kali · Arch · Fedora · openSUSE · Gentoo · Alpine · NixOS.</sub>
+<sub>Inside <b>dotgibson</b>: <a href="https://github.com/dotgibson/dotfiles-core">core</a> · <a href="https://github.com/dotgibson/dotfiles-Offense">Offense 🔴</a> · <a href="https://github.com/dotgibson/dotfiles-Defense">Defense 🔵</a> · <a href="https://github.com/dotgibson/dotfiles-web">web</a> · plus per-OS repos for macOS · Windows · Debian/Ubuntu/Kali · Arch · Fedora · openSUSE · Gentoo · Alpine · NixOS · Void · FreeBSD.</sub>
 
 ---
 
